@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+*.spec.bak
+
+# Local data
+.data/
+*.log
+*.lock
+.first_run_done_mtproto
+.ipv6_warned
+
+# Local scripts
+start-my-proxy.bat
+upgrade tg proxy.txt
